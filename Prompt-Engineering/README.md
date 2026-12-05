@@ -16,6 +16,11 @@
 - [My Personal Draft](#my-personal-draft)
 - [acknowledgment](#acknowledgment)
 
+## To have in your prompt
+- context
+- constraints
+- Definition of done
+
 ## Different Parts of a perfect prompt
 1. AI Persona
 2. Context
