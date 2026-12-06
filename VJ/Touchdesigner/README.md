@@ -1,5 +1,15 @@
 # TouchDesigner
 
+## Table of contents
+- [User Interface](#user-interface)
+- [Shortcuts](#shortcuts)
+- [Tips & Tricks](#tips--tricks)
+- [Operators](#operators)
+  - [TOP](#top)
+  - [CHOP](#chop)
+  - [COMP](#comp)
+- [Acknowledgement](#acknowledgment)
+
 
 ## User Interface
 - navigation bar
@@ -17,6 +27,13 @@
 - color your component using ' C '
 - Pressing ' D ' enters you to display mode
 - Pressing ' A ' make something active, for DATs and SOPs
+
+## Tips & Tricks
+- Instancing happens on GPU
+
+Add contents to touchdesigner.md
+https://www.youtube.com/watch?v=_W_qOMhEnfI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=18
+15 audio overview - 00:00
 
 ## Operators
 - COMP: components - can hold other compenets
@@ -42,12 +59,6 @@
 - container: is also a container but for outputing. It is good for creating UI
   
 
-## Tips & Tricks
-- Instancing happens on GPU
-
-Add contents to touchdesigner.md
-https://www.youtube.com/watch?v=_W_qOMhEnfI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=18
-15 audio overview - 00:00
 
 # acknowledgment
 ## Contributors
