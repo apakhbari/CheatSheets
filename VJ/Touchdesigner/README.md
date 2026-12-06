@@ -19,6 +19,8 @@
 
 - up in menu O/I toggle (cooking on/off) could stop all sorts of processing inside application
 
+- What is at left side of each operator is called flag. for example viewing flag
+
 - Wires can only be connected between operators of the same family and have the same color as their respective families. Wires can be static or animated. An animated wire in your network is a visual hint that there is a flow of data that is actively cooking between operators.
 - Links can be used to connect operators of the same or different family (like with Select OPs), and are also seen when data is converted between families. Links appear as dotted lines in the network and can be hidden or exposed by the hotkey ‘x’. Links share the same characteristics of animation as wires – animated links are a visual cue that there is a flow of information that is actively being evaluated (cooking) in your network. 
 
@@ -32,6 +34,11 @@
 - color your component using ' C '
 - Pressing ' D ' enters you to display mode
 - Pressing ' A ' make something active, for DATs and SOPs
+
+- pressing ' a ' --> active viewer flag for operators
+- You can navigate through OP Create Dialog with ' TAB ' & ' SHIFT + TAB ' and also for choosing multiple operators connected to each other, hold ' SHIFT '
+
+- FOr connecting multiple components to another component, right click and select them, then connect one to desired component
 
 ## Tips & Tricks
 - Instancing happens on GPU
@@ -56,19 +63,25 @@
 - For adding/differentiating and lots of other processes, ` composite ` is a pretty good operator
 - ` null ` operators are for when you need an endpoint, whether for connecting something to other families, whether to export it
 
-## CHOP
+## CHOP (Channel Operator)
 - When we are working on audio in TD, we are in CHOP world
 
 
 ## COMP
 - base: is a container for our things, used to structure our networks
 - container: is also a container but for outputing. It is good for creating UI
+
+## COMP
+- Components have view, right click on it and you can preview what is going on
+
+## Connections
+- for referencing a CHOP signal to a TOP value, first put CHOP into active view mode, then click on it, hold it and release mouse on desired TOP Value 
   
 
 
 Add contents to touchdesigner.md
-https://www.youtube.com/watch?v=_W_qOMhEnfI&list=PLFrhecWXVn5862cxJgysq9PYSjLdfNiHz&index=18
-15 audio overview - 00:00
+https://learn.derivative.ca/courses/100-fundamentals/lessons/101-navigating-the-environment/topic/working-with-dats/
+Working with DATs
 
 # acknowledgment
 ## Contributors
