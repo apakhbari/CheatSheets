@@ -21,6 +21,8 @@
 
 - What is at left side of each operator is called flag. for example viewing flag
 
+- Inside viewer active, right click and select ` Display Options `
+
 - Wires can only be connected between operators of the same family and have the same color as their respective families. Wires can be static or animated. An animated wire in your network is a visual hint that there is a flow of data that is actively cooking between operators.
 - Links can be used to connect operators of the same or different family (like with Select OPs), and are also seen when data is converted between families. Links appear as dotted lines in the network and can be hidden or exposed by the hotkey ‘x’. Links share the same characteristics of animation as wires – animated links are a visual cue that there is a flow of information that is actively being evaluated (cooking) in your network. 
 
@@ -59,13 +61,21 @@
   - generators are a darker shade of the family color, generate data, and only have an output. 
   - Filters are the lighter shade of the family color, have both an input and output, and are used to transform the data of a given family.
 
-## TOP
+## TOP (Texture Operator)
 - For adding/differentiating and lots of other processes, ` composite ` is a pretty good operator
 - ` null ` operators are for when you need an endpoint, whether for connecting something to other families, whether to export it
 
 ## CHOP (Channel Operator)
 - When we are working on audio in TD, we are in CHOP world
 
+## DAT (Data Operator)
+- results of prints would be in ` Dialogs > Textports and DATs `
+
+
+## SOP (Surface Operator)
+- 
+
+## MAT (Material Operator)
 
 ## COMP
 - base: is a container for our things, used to structure our networks
@@ -80,8 +90,8 @@
 
 
 Add contents to touchdesigner.md
-https://learn.derivative.ca/courses/100-fundamentals/lessons/101-navigating-the-environment/topic/working-with-dats/
-Working with DATs
+https://learn.derivative.ca/courses/100-fundamentals/lessons/102-tops-working-with-images/topic/adjusting-images/
+Adjusting Images
 
 # acknowledgment
 ## Contributors
