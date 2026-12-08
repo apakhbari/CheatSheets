@@ -67,6 +67,7 @@
 
 ## CHOP (Channel Operator)
 - When we are working on audio in TD, we are in CHOP world
+- when releasing mouse for a chop, we have two options 1. export chop 2. reference chop (in form of a python expression)
 
 ## DAT (Data Operator)
 - results of prints would be in ` Dialogs > Textports and DATs `
@@ -90,8 +91,9 @@
 
 
 Add contents to touchdesigner.md
-https://learn.derivative.ca/courses/100-fundamentals/lessons/102-tops-working-with-images/topic/adjusting-images/
-Adjusting Images
+https://learn.derivative.ca/courses/100-fundamentals/lessons/103-chops-working-with-signals/topic/creating-patterns/
+Creating Patterns with CHOPs
+
 
 # acknowledgment
 ## Contributors
