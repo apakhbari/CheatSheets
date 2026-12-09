@@ -44,6 +44,8 @@
 
 ## Tips & Tricks
 - Instancing happens on GPU
+- TD matemtical operations are top down, 12 / 4 = 3, 12 node is up (first input of math chop for example) and 4 is down (second input of math chop for example)
+- A trigger op: ADSR --> Attack - Decay - Sustain - Release
 
 ## Operators
 - COMP: components - can hold other compenets
@@ -91,9 +93,8 @@
 
 
 Add contents to touchdesigner.md
-https://learn.derivative.ca/courses/100-fundamentals/lessons/103-chops-working-with-signals/topic/creating-patterns/
-Creating Patterns with CHOPs
-
+https://learn.derivative.ca/courses/100-fundamentals/lessons/104-rendering-3d-scenes/topic/basic-render-setup/
+Basic Render Setup
 
 # acknowledgment
 ## Contributors
