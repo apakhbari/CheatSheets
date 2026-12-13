@@ -36,6 +36,7 @@
 - color your component using ' C '
 - Pressing ' D ' enters you to display mode
 - Pressing ' A ' make something active, for DATs and SOPs
+- Holding ` alt ` will help you add a null
 
 - pressing ' a ' --> active viewer flag for operators
 - You can navigate through OP Create Dialog with ' TAB ' & ' SHIFT + TAB ' and also for choosing multiple operators connected to each other, hold ' SHIFT '
@@ -46,6 +47,8 @@
 - Instancing happens on GPU
 - TD matemtical operations are top down, 12 / 4 = 3, 12 node is up (first input of math chop for example) and 4 is down (second input of math chop for example)
 - A trigger op: ADSR --> Attack - Decay - Sustain - Release
+- ` Camera (COMP) +  Light (COMP) + Gepmetry --> Render (TOP) ` are together
+- a null COMP acts as an empty geometry witout having any geometry
 
 ## Operators
 - COMP: components - can hold other compenets
@@ -93,8 +96,8 @@
 
 
 Add contents to touchdesigner.md
-https://learn.derivative.ca/courses/100-fundamentals/lessons/104-rendering-3d-scenes/topic/basic-render-setup/
-Basic Render Setup
+https://learn.derivative.ca/courses/100-fundamentals/lessons/105-comps-interfaces-organization-outputs/topic/perform-mode-output-basics/
+Perform Mode & Output Basics
 
 # acknowledgment
 ## Contributors
