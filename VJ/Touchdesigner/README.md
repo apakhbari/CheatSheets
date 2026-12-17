@@ -49,6 +49,8 @@
 - A trigger op: ADSR --> Attack - Decay - Sustain - Release
 - ` Camera (COMP) +  Light (COMP) + Gepmetry --> Render (TOP) ` are together
 - a null COMP acts as an empty geometry witout having any geometry
+- TD has two modes, Desing mode & perform mode. Design mode is default mode that we start application into it
+- we can enter perform mode by pressing ` F1 ` and escape it using ` esc ` 
 
 ## Operators
 - COMP: components - can hold other compenets
@@ -87,6 +89,10 @@
 - base: is a container for our things, used to structure our networks
 - container: is also a container but for outputing. It is good for creating UI
 
+- TD has two modes, Desing mode & perform mode. Design mode is default mode that we start application into it
+- we can enter perform mode by pressing ` F1 ` and escape it using ` esc ` 
+- what is being shonw in perform mode is output of a window comp op. a window op can show any operators output
+
 ## COMP
 - Components have view, right click on it and you can preview what is going on
 
@@ -96,8 +102,8 @@
 
 
 Add contents to touchdesigner.md
-https://learn.derivative.ca/courses/100-fundamentals/lessons/105-comps-interfaces-organization-outputs/topic/perform-mode-output-basics/
-Perform Mode & Output Basics
+https://learn.derivative.ca/courses/100-fundamentals/lessons/107-dats-scripting-python/topic/essential-python-expressions/
+Essential Python Expressions
 
 # acknowledgment
 ## Contributors
