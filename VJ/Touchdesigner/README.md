@@ -79,6 +79,36 @@
 ## DAT (Data Operator)
 - results of prints would be in ` Dialogs > Textports and DATs `
 
+- There is a purple square on right below of some operators, clicking on it would show a list of *CALLBACK* fnctions
+
+- There is also a debug() function that can be used instead of print()
+
+- We can see an expressions direct result by ` OP > DAT > Evaluate `
+
+```
+absTime.seconds  --> absolute time since start of TouchDesigner
+
+absTime.frame
+
+op(‘some_op’).par.theParName
+
+op(‘some_op’).par[‘theParName’]
+
+parent().name
+
+parent() --> gives location (example: /project1/container_1)
+
+tdu --> sets of operations implemented here
+tdu.digits('Hello world 19')  --> 19
+```
+
+- ` OP > DAT > * Execute ` --> multiple python functions that respond to events, like:
+  - On to Off
+  - Off to On
+  - While On
+  - While Off
+  - Value Change
+
 
 ## SOP (Surface Operator)
 - 
@@ -102,8 +132,9 @@
 
 
 Add contents to touchdesigner.md
-https://learn.derivative.ca/courses/100-fundamentals/lessons/107-dats-scripting-python/topic/essential-python-expressions/
-Essential Python Expressions
+https://learn.derivative.ca/courses/100-fundamentals/lessons/107-dats-scripting-python/topic/reading-and-using-the-textport/
+Reading & Using the Textport
+
 
 # acknowledgment
 ## Contributors
