@@ -51,6 +51,12 @@
 - a null COMP acts as an empty geometry witout having any geometry
 - TD has two modes, Desing mode & perform mode. Design mode is default mode that we start application into it
 - we can enter perform mode by pressing ` F1 ` and escape it using ` esc ` 
+- Exploring Operator Snippets: You can get to operator snippets in three different ways. You can open Operator Snippets in the Help menu. You can right-click on any node and select Operator Snippets. You can right-click on any operator in the OP Create menu and select Operator Snippets.
+- The Palette is a collection of reusable components that you can drag and drop in your network. While it’s often very exciting to create your own tools in TouchDesigner, you can also quickly pull components built by Derivative’s team or create your own library of reusable components.
+- there’s a set of helpful Python Examples for both new and experienced users located in the Help menu. These examples cover a wide range of Python use cases, and how  you can use various scripting approaches with TouchDesigner networks. When you open the Python Examples file you’ll find examples located in Base COMPs in the network. Navigate into a Base COMP to see a collection of Python Examples for that topic. When working with Python it’s often helpful to open the Textport (alt+t on Windows or option+t on Mac) for debugging and viewing print statements.
+- For a project running at 60 fps, we have a total of 16.667 ms to use for a single frame. When you middle mouse click on an operator you can see the CPU time (in milliseconds) that the node is using. 
+- One of the best ways we can check our project’s performance is by using the Performance Monitor which gives you the CPU time that is consumed by each operator that cooks in one single frame. The Performance Monitor dialog (Dialogs -> Performance Monitor) allows you to monitor and diagnose which operators consume the most CPU processing time and what order operations are done, so you can optimize your networks. You can also use Probe (found in the Palette) for a visual performance monitor of the CPU and GPU time and memory.
+
 
 ## Operators
 - COMP: components - can hold other compenets
@@ -78,6 +84,7 @@
 
 ## DAT (Data Operator)
 - results of prints would be in ` Dialogs > Textports and DATs `
+- We can drag and drop scripting OPs to upside of textport, this way we have an IDE-like window there which can be used
 
 - There is a purple square on right below of some operators, clicking on it would show a list of *CALLBACK* fnctions
 
@@ -123,17 +130,27 @@ tdu.digits('Hello world 19')  --> 19
 - we can enter perform mode by pressing ` F1 ` and escape it using ` esc ` 
 - what is being shonw in perform mode is output of a window comp op. a window op can show any operators output
 
-## COMP
 - Components have view, right click on it and you can preview what is going on
 
 ## Connections
 - for referencing a CHOP signal to a TOP value, first put CHOP into active view mode, then click on it, hold it and release mouse on desired TOP Value 
-  
+
+## Interoperability Protocols: OSC & DMX
+- Open Sound Control or OSC is an open protocol that is integrated into many creative applications. OSC provides channels of control that are streamed between programs via network socket ports. As long as the programs are on the same machine and using the same port they will be able to communicate. OSC can also operate between two machines on a network.
+
+- MIDI control is a great way to communicate with other programs or input devices. Input devices MIDI controls can be accessed with the MIDI In CHOP or MIDI In DAT. In order to map these devices in a way that TouchDesigner can use them you need to open the MIDI Device Mapper in the “Dialogs” menu. 
+
+- DMX is a standard protocol for lighting fixture control. TouchDesigner supports the Enttec family ODE, Art-Net, sACN, and KiNET lighting control protocols that are based on DMX. The DMX Out CHOP can send DMX data out via network connections or USB interfaces.
+
+- TouchDesigner also supports base TCP and UDP internet protocols. The TCP/IP DAT can be configured as a client or server and can send / receive text or byte arrays. TCP/IP requires a packet exchange to occur that can guarantee packet order and delivery. TCP/IP is useful for one time commands or applications that require acknowledgement of data received.
+
+- Built on top of these protocols are the Web Client DAT, the Web Server DAT, the WebSocket DAT, the SocketIO DAT, the WebRTC DAT, the MQTT Client DAT, the Web Render TOP and the Web Browser COMP in the palette.
+
 
 
 Add contents to touchdesigner.md
-https://learn.derivative.ca/courses/100-fundamentals/lessons/107-dats-scripting-python/topic/reading-and-using-the-textport/
-Reading & Using the Textport
+https://learn.derivative.ca/courses/100-fundamentals/lessons/109-pops-working-with-points/topic/fundamentals-of-pops/
+Fundamentals of POPs
 
 
 # acknowledgment
