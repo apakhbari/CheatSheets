@@ -132,6 +132,9 @@ tdu.digits('Hello world 19')  --> 19
 
 - Components have view, right click on it and you can preview what is going on
 
+## POP
+- POPs can be used to create and modify 3D geometry data that runs on GPU-accelerated graphics cards or chips. The core data for POPs are ‘points with attributes,’ that then form the basis for particle systems, point clouds, lines, polygons, and other 3D shapes.
+
 ## Connections
 - for referencing a CHOP signal to a TOP value, first put CHOP into active view mode, then click on it, hold it and release mouse on desired TOP Value 
 
