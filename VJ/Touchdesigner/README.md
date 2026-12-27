@@ -151,9 +151,11 @@ tdu.digits('Hello world 19')  --> 19
 
 
 
+
 Add contents to touchdesigner.md
-https://learn.derivative.ca/courses/100-fundamentals/lessons/109-pops-working-with-points/topic/fundamentals-of-pops/
-Fundamentals of POPs
+
+
+- Refer to the Write a GLSL TOP article for more info on using this TOP. http://www.derivative.ca/wiki099/index.php?title=Write_a_GLSL_TOP
 
 
 # acknowledgment
