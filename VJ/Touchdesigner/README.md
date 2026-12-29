@@ -152,10 +152,10 @@ tdu.digits('Hello world 19')  --> 19
 
 
 
-Add contents to touchdesigner.md
-
-
 - Refer to the Write a GLSL TOP article for more info on using this TOP. http://www.derivative.ca/wiki099/index.php?title=Write_a_GLSL_TOP
+
+
+Add contents to touchdesigner.md
 
 
 # acknowledgment
